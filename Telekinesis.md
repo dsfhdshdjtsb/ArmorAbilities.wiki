@@ -4,7 +4,7 @@ Pull nearby enemies
 - Fuse timer: 2 seconds
 - Explosion strength: 2/2.5/3/3.5/4
 
-**Type:** Chestplate Ability
+**Type:** Helmet Ability
 
 **Max Level:** 5
 
