@@ -2,7 +2,7 @@
 Instantly refresh cooldowns, excluding this one
 - Cooldown: 50/45/40/35/30 seconds
 
-**Type:** Helemt Ability
+**Type:** Helmet Ability
 
 **Max Level:** 5
 
