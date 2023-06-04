@@ -1,5 +1,5 @@
 ### Effect
-Freeze nearby enemies, slowing and dealing damage over time to them.
+Freeze and slow nearby enemies upon landing
 - Cooldown: 14/13/12/11/10
 - AOE: 7 blocks
 - Slowness Level: 1/1/1/2/2
