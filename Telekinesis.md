@@ -1,8 +1,7 @@
 ### Effect
-Pull nearby enemies
+Pull nearby enemies toward you
 - Cooldown: 19/18/17/16/15 seconds
-- Fuse timer: 2 seconds
-- Explosion strength: 2/2.5/3/3.5/4
+- AOE: 6/7/8/9/10 blocks
 
 **Type:** Helmet Ability
 
