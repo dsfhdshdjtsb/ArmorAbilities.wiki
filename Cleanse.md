@@ -1,6 +1,6 @@
 ### Effect
 Cleanse all status effects, flame, and frost
-- Cooldown: 14/13/12/11/10 seconds
+- Cooldown: 18/16/14/12/10 seconds
 
 **Type:** Chestplate Ability
 
