@@ -1,3 +1,5 @@
+[Change log] (https://github.com/dsfhdshdjtsb/ArmorAbilities/wiki/Change-Log)
+
 ### Helmet Enchantments
 - [Focus](https://github.com/dsfhdshdjtsb/ArmorAbilities/wiki/Focus)
 - [Mind Control](https://github.com/dsfhdshdjtsb/ArmorAbilities/wiki/Mind-Control)
