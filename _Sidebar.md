@@ -1,4 +1,4 @@
-[Change log] (https://github.com/dsfhdshdjtsb/ArmorAbilities/wiki/Change-Log)
+[Change log](https://github.com/dsfhdshdjtsb/ArmorAbilities/wiki/Change-Log)
 
 ### Helmet Enchantments
 - [Focus](https://github.com/dsfhdshdjtsb/ArmorAbilities/wiki/Focus)
