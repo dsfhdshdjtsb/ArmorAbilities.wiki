@@ -4,7 +4,8 @@
 - NOW AVAILABLE ON FORGE
 - Change Anvil stomp from knockup to knockback - note to self: FIX WIKI
 - tnt/anvil will now render in first person during anvil stomp and explode
-- minor bugfixes and changes
+- anvil stomp/tnt now change player movement speed instead of removing all movement
+   - knockback will now work on tnt players, and the momentum of landing should feel slightly different
 
 ## 0.1.5
 - works on servers now lol
