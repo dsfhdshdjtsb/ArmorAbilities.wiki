@@ -1,9 +1,16 @@
-## 0.2.0 (upcoming)
+## 0.1.6 (upcoming)
+- NOW AVAILABLE ON FORGE
+- Change Anvil stomp from knockup to knockback - note to self: FIX WIKI
+- tnt/anvil will now render in first person during anvil stomp and explode
+- minor bugfixes and changes
+
+## 0.1.5
+- works on servers now lol
+
+
+potential future changes
 - change anvil from knockup to knockback (not impl)
 - change frost stomp slowness duration to match frost ticks (not impl)
 - make stomps AOE scale 4/5/6/7/8 (not impl)
 - rush duration 4/4.5/5/5.5/6 (not impl)
 - NEW ABILITIES - 1 of each type (not impl)
-
-## 0.1.5
-- works on servers now lol
