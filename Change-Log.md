@@ -1,4 +1,6 @@
-## 0.1.6 (upcoming)
+## 0.1.7 (upcoming)
+- fix enchant desc for anvil stomp, add support for forge
+## 0.1.6 
 - NOW AVAILABLE ON FORGE
 - Change Anvil stomp from knockup to knockback - note to self: FIX WIKI
 - tnt/anvil will now render in first person during anvil stomp and explode
