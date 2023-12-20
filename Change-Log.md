@@ -1,3 +1,10 @@
+## 0.1.9 
+ - update to 1.20.4
+ - siphon now grants absorption instead of health
+   - lasts for level + 1 seconds
+   - absorption strength = # of enemies, capped at 5
+   - now works better in y direction
+
 ## 0.1.7 (upcoming)
 - fix enchant desc for anvil stomp, add support for forge
 ## 0.1.6 
